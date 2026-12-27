@@ -6,7 +6,7 @@
   "use strict";
   const ACCOUNT = "caalabengalego"; // Ex.: nome-da-tua-conta (non introducir un contrasinal)
   const toolIds = new Set(["mapa-barreiras"]);
-  const actions = new Set(["acceso","informe-xerado","imprimir-solicitado","descarga-txt-solicitada","idioma-gl","idioma-es","valoracion-util","valoracion-mellorable","valoracion-non-util"]);
+  const actions = new Set(["acceso","informe-xerado","imprimir-solicitado","descarga-txt-solicitada","descarga-odt-solicitada","idioma-gl","idioma-es","valoracion-util","valoracion-mellorable","valoracion-non-util"]);
   const configured = /^[a-z0-9][a-z0-9-]{0,62}$/.test(ACCOUNT) && location.protocol === "https:";
   let allowed = false, mounted = false, toolId = "", currentLanguage = "gl";
   let checkbox, textLabel, description, privacy, feedback, feedbackTitle, feedbackNote, feedbackStatus, feedbackButtons=[];let feedbackSent=false;
